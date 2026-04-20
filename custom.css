@@ -1,0 +1,18 @@
+/* ===== AJUSTES DEL MAPA ===== */
+
+#mapa {
+  background-color: transparent !important;
+  margin-top: -120px !important;
+  position: relative;
+  z-index: 2;
+}
+
+.projects-section#mapa {
+  background-color: transparent !important;
+}
+
+#map {
+  height: 500px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
